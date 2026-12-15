@@ -55,7 +55,7 @@
     "@types/node": "^22",
     "better-auth": "1.7.16",
     "tsup": "^8.5.1",
-    "typescript": "^5.9",
+    "typescript": "^7.0",
     "vitest": "^4.1.10"
   }
 }
